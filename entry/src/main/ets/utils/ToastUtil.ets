@@ -6,7 +6,7 @@ export interface ToastOptions {
 }
 
 class ToastUtil {//第五次
-  private uiContext: UIContext | undefined;
+  private uiContext: UIContext | undefined;//第六次
 
   init(uiContext: UIContext): void {
     this.uiContext = uiContext;
