@@ -12,7 +12,7 @@ struct Index {
     toast.init(this.getUIContext())
   }
 //develop
-  build() {
+  build() {//第一次
     Column() {
       Text('开始 · 对齐属性示例我是有改动的')
         .fontSize(18)
