@@ -14,7 +14,7 @@ struct Index {
 //first
   build() {
     Column() {
-      Text('开始 · 对齐属性示例')
+      Text('开始 · 对齐属性示例我是有改动的')
         .fontSize(18)
         .fontWeight(FontWeight.Bold)
         .width('100%')
