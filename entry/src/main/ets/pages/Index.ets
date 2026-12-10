@@ -13,7 +13,7 @@ struct Index {
   }
 //develop
   build() {//第一次
-    Column() {
+    Column() {//第二次
       Text('开始 · 对齐属性示例我是有改动的')
         .fontSize(18)
         .fontWeight(FontWeight.Bold)
