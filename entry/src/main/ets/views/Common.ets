@@ -5,7 +5,7 @@ export struct ColorBox {
   label: string = 'A';
   sizeValue: number = 44;
 
-  build() {
+  build() {//第五次
     Text(this.label)
       .fontSize(14)
       .fontWeight(FontWeight.Medium)

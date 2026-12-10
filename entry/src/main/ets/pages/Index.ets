@@ -9,7 +9,7 @@ import { RelativeDemo } from '../views/RelativeDemo';
 @Component
 struct Index {
   aboutToAppear(): void {
-    toast.init(this.getUIContext())
+    toast.init(this.getUIContext())//第五次
   }
 //develop
   build() {//第一次

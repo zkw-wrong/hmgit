@@ -5,7 +5,7 @@ export interface ToastOptions {
   duration?: number;
 }
 
-class ToastUtil {
+class ToastUtil {//第五次
   private uiContext: UIContext | undefined;
 
   init(uiContext: UIContext): void {
