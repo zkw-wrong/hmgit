@@ -11,7 +11,7 @@ struct Index {
   aboutToAppear(): void {
     toast.init(this.getUIContext())
   }
-//first
+//develop
   build() {
     Column() {
       Text('开始 · 对齐属性示例我是有改动的')
