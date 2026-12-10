@@ -25,7 +25,7 @@ struct Index {
           toast.show('点击了')
         })
 
-      Tabs({ barPosition: BarPosition.End }) {
+      Tabs({ barPosition: BarPosition.End }) {//第四次
         TabContent() {
           ColumnDemo()
         }
